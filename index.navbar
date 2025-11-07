@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Navbar</title>
+    <style>
+        /* CSS akan dimasukkan di sini */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .navbar {
+            list-style-type: none; /* Hilangkan bullet point */
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* Penting untuk float */
+            background-color: #333; /* Warna latar belakang navbar */
+        }
+
+        .navbar li {
+            float: left; /* Tampilkan item secara horizontal */
+        }
+
+        .navbar li a {
+            display: block; /* Membuat seluruh area li dapat diklik */
+            color: white; /* Warna teks link */
+            text-align: center;
+            padding: 14px 16px; /* Spasi di dalam link */
+            text-decoration: none; /* Hilangkan garis bawah pada link */
+        }
+
+        /* Mengubah warna saat mouse berada di atas link */
+        .navbar li a:hover {
+            background-color: #111;
+        }
+
+        /* Menandai halaman yang sedang aktif */
+        .navbar li a.active {
+            background-color: #04AA6D;
+        }
+    </style>
+</head>
+<body>
+
+    <ul class="navbar">
+        <li><a class="active" href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <h1>Navigasi Bar</h1>
+    <p>Navigasi Bar ini dibuat oleh Agela Ambarsari.</p>
+
+</body>
+</html>
